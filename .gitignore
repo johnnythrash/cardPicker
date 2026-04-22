@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# SvelteKit auto-generated files (can be deleted/regenerated anytime)
+.svelte-kit/
+
+# Build output
+build/
+package/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Tooling and IDEs
+.DS_Store
+.vscode/
+.idea/
+*.lcov
+.eslintcache
+
+# Vite specific
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+dist
+test-results/
+package-lock.json
+yarn.lock
+vite.config.js.timestamp-*
+/packages/package/test/**/package
+/documentation/types.js
+.vercel_build_output
+.svelte-kit
+.cloudflare
+.pnpm-debug.log
+.netlify
+.turbo
+.vercel
+.test-tmp
+symlink-from
+.idea/
